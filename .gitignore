@@ -8,4 +8,4 @@ __pycache__/
 *.dll
 *.egg-info/
 .env
-air_drawing_*.png
+air_drawing_2*.png
